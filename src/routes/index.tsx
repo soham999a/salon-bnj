@@ -13,22 +13,6 @@ import { useReveal } from "@/hooks/use-reveal";
 
 export const Route = createFileRoute("/")({
   component: Index,
-  head: () => ({
-    meta: [
-      { title: "Too Classic — Luxury Hair & Beauty Salon" },
-      {
-        name: "description",
-        content:
-          "Too Classic is a luxury hair and beauty atelier where classic elegance meets contemporary artistry. Book a personalised consultation with our master stylists.",
-      },
-      { property: "og:title", content: "Too Classic — Timeless Beauty, Modern Artistry" },
-      {
-        property: "og:description",
-        content:
-          "A luxury hair and beauty atelier in NYC. Cuts, colour, bridal and restorative treatments by master stylists.",
-      },
-    ],
-  }),
 });
 
 function Index() {
